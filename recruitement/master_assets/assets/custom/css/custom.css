@@ -1,0 +1,19 @@
+.dashboard-card-main-icon{
+    font-size: 50px;
+}
+.dashboard-card-main-icon:hover{
+    font-size: 56px;
+}
+
+.main-navbar-icon{
+    font-size: 30px;
+}
+.main-navbar-icon:hover{
+    font-size: 35px;
+    font-weight: bolder;
+    color: white;
+}
+
+.certificates_icon_size{
+    font-size: 100px;
+}
